@@ -1,0 +1,9 @@
+{
+  "/api/v1/orders/route": "app/api/v1/orders/route.js",
+  "/api/v1/tenant/config/route": "app/api/v1/tenant/config/route.js",
+  "/api/v1/stores/nearby/route": "app/api/v1/stores/nearby/route.js",
+  "/api/v1/menu/route": "app/api/v1/menu/route.js",
+  "/page": "app/page.js",
+  "/portal/page": "app/portal/page.js",
+  "/items/[itemId]/page": "app/items/[itemId]/page.js"
+}

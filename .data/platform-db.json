@@ -1,0 +1,1075 @@
+{
+  "tenants": [
+    {
+      "tenantId": "sakura-roll",
+      "slug": "sakura-roll",
+      "businessName": "Arakan Sushi",
+      "tagline": "Handcrafted Sushi, Crispy Maki & Bento Boxes — Ready in Minutes",
+      "domain": "sakura-roll.localhost",
+      "themeConfig": {
+        "primaryColor": "#15290f",
+        "primaryFg": "#FFFFFF",
+        "accentColor": "#401735",
+        "accentFg": "#FFFFFF",
+        "backgroundColor": "#7e6d7b",
+        "surfaceColor": "#FFFFFF",
+        "textColor": "#171717",
+        "mutedColor": "#6B7280",
+        "fontPreset": "display",
+        "borderRadius": "rounded",
+        "logoEmoji": "🍣",
+        "heroBadge": "LIMITED-TIME CHEF DROP",
+        "heroTitle": "Arakanese Sushi - Herald Square",
+        "heroSubtitle": "8-pc Dragon Roll, 4-pc Salmon Nigiri, crispy gyoza & cold matcha tea. Order ahead for lightning-fast pickup.",
+        "heroCta": "Order Sushi Now"
+      },
+      "featureFlags": {
+        "enableDelivery": true,
+        "enablePickup": true,
+        "showNutrition": true,
+        "showOrderTracker": true
+      }
+    },
+    {
+      "tenantId": "bite-burger",
+      "slug": "bite-burger",
+      "businessName": "BiteBurger Express",
+      "tagline": "Double-Seared Smash Burgers, Waffle Fries & Hand-Spun Shakes",
+      "domain": "bite-burger.localhost",
+      "themeConfig": {
+        "primaryColor": "#DA291C",
+        "primaryFg": "#FFFFFF",
+        "accentColor": "#FFC72C",
+        "accentFg": "#111827",
+        "backgroundColor": "#FFFDF7",
+        "surfaceColor": "#FFFFFF",
+        "textColor": "#1F2937",
+        "mutedColor": "#6B7280",
+        "fontPreset": "display",
+        "borderRadius": "pill",
+        "logoEmoji": "🍔",
+        "heroBadge": "QSR FAVORITE COMBO",
+        "heroTitle": "Double Gold Smash Meal",
+        "heroSubtitle": "Two lacy-edged beef patties, aged cheddar, house tangy sauce, crispy crinkle fries & iced soda.",
+        "heroCta": "Build Your Meal"
+      },
+      "featureFlags": {
+        "enableDelivery": true,
+        "enablePickup": true,
+        "showNutrition": true,
+        "showOrderTracker": true
+      }
+    },
+    {
+      "tenantId": "verde-bowl",
+      "slug": "verde-bowl",
+      "businessName": "Verde Bowl Kitchen",
+      "tagline": "Bright Mediterranean Bowls, Warm Pitas & Herb-Roasted Proteins",
+      "domain": "verde-bowl.localhost",
+      "themeConfig": {
+        "primaryColor": "#d2ec09",
+        "primaryFg": "#111827",
+        "accentColor": "#0dc1f2",
+        "accentFg": "#111827",
+        "backgroundColor": "#3e6047",
+        "surfaceColor": "#FFFFFF",
+        "textColor": "#112419",
+        "mutedColor": "#4B6356",
+        "fontPreset": "serif",
+        "borderRadius": "rounded",
+        "logoEmoji": "🥗",
+        "heroBadge": "SEASONAL HARVEST",
+        "heroTitle": "Charred Harissa Chicken Bowl",
+        "heroSubtitle": "Saffron basmati, whipped feta, pickled red onion, crisp cucumber & lemon-tahini drizzle.",
+        "heroCta": "Customize Your Bowl"
+      },
+      "featureFlags": {
+        "enableDelivery": true,
+        "enablePickup": true,
+        "showNutrition": true,
+        "showOrderTracker": true
+      }
+    }
+  ],
+  "stores": [
+    {
+      "storeId": "sakura-midtown",
+      "tenantId": "sakura-roll",
+      "name": "Sakura Roll — Herald Square",
+      "address": "128 W 34th St",
+      "city": "New York",
+      "state": "NY",
+      "postalCode": "10001",
+      "lat": 40.7501,
+      "lng": -73.9896,
+      "hoursText": "Open daily · 10:30 AM – 11:00 PM",
+      "supportsPickup": true,
+      "supportsDelivery": true,
+      "estimatedPrepMins": 12,
+      "isActive": true
+    },
+    {
+      "storeId": "sakura-soho",
+      "tenantId": "sakura-roll",
+      "name": "Sakura Roll — SoHo Broadway",
+      "address": "512 Broadway",
+      "city": "New York",
+      "state": "NY",
+      "postalCode": "10012",
+      "lat": 40.7229,
+      "lng": -73.9986,
+      "hoursText": "Open daily · 11:00 AM – 11:30 PM",
+      "supportsPickup": true,
+      "supportsDelivery": true,
+      "estimatedPrepMins": 15,
+      "isActive": true
+    },
+    {
+      "storeId": "sakura-williamsburg",
+      "tenantId": "sakura-roll",
+      "name": "Sakura Roll — Bedford Ave",
+      "address": "184 Bedford Ave",
+      "city": "Brooklyn",
+      "state": "NY",
+      "postalCode": "11249",
+      "lat": 40.7182,
+      "lng": -73.9566,
+      "hoursText": "Open daily · 11:00 AM – 10:30 PM",
+      "supportsPickup": true,
+      "supportsDelivery": true,
+      "estimatedPrepMins": 14,
+      "isActive": true
+    },
+    {
+      "storeId": "sakura-lic",
+      "tenantId": "sakura-roll",
+      "name": "Sakura Roll — Court Square",
+      "address": "44-02 23rd St",
+      "city": "Long Island City",
+      "state": "NY",
+      "postalCode": "11101",
+      "lat": 40.7481,
+      "lng": -73.9455,
+      "hoursText": "Open daily · 10:30 AM – 10:00 PM",
+      "supportsPickup": true,
+      "supportsDelivery": false,
+      "estimatedPrepMins": 10,
+      "isActive": true
+    },
+    {
+      "storeId": "burger-times-sq",
+      "tenantId": "bite-burger",
+      "name": "BiteBurger — Bryant Park",
+      "address": "1065 Avenue of the Americas",
+      "city": "New York",
+      "state": "NY",
+      "postalCode": "10018",
+      "lat": 40.7536,
+      "lng": -73.9849,
+      "hoursText": "Open 24 Hours",
+      "supportsPickup": true,
+      "supportsDelivery": true,
+      "estimatedPrepMins": 8,
+      "isActive": true
+    },
+    {
+      "storeId": "burger-union-sq",
+      "tenantId": "bite-burger",
+      "name": "BiteBurger — Union Square",
+      "address": "33 E 14th St",
+      "city": "New York",
+      "state": "NY",
+      "postalCode": "10003",
+      "lat": 40.7351,
+      "lng": -73.9911,
+      "hoursText": "Open daily · 7:00 AM – 2:00 AM",
+      "supportsPickup": true,
+      "supportsDelivery": true,
+      "estimatedPrepMins": 10,
+      "isActive": true
+    },
+    {
+      "storeId": "burger-brooklyn",
+      "tenantId": "bite-burger",
+      "name": "BiteBurger — Williamsburg North",
+      "address": "245 Berry St",
+      "city": "Brooklyn",
+      "state": "NY",
+      "postalCode": "11249",
+      "lat": 40.7161,
+      "lng": -73.9612,
+      "hoursText": "Open daily · 10:00 AM – 12:00 AM",
+      "supportsPickup": true,
+      "supportsDelivery": true,
+      "estimatedPrepMins": 9,
+      "isActive": true
+    },
+    {
+      "storeId": "verde-flatiron",
+      "tenantId": "verde-bowl",
+      "name": "Verde Bowl — Flatiron",
+      "address": "902 Broadway",
+      "city": "New York",
+      "state": "NY",
+      "postalCode": "10010",
+      "lat": 40.7393,
+      "lng": -73.9896,
+      "hoursText": "Mon–Sun · 10:30 AM – 9:30 PM",
+      "supportsPickup": true,
+      "supportsDelivery": true,
+      "estimatedPrepMins": 10,
+      "isActive": true
+    },
+    {
+      "storeId": "verde-uws",
+      "tenantId": "verde-bowl",
+      "name": "Verde Bowl — Columbus Ave",
+      "address": "312 Columbus Ave",
+      "city": "New York",
+      "state": "NY",
+      "postalCode": "10023",
+      "lat": 40.7791,
+      "lng": -73.9776,
+      "hoursText": "Mon–Sun · 11:00 AM – 9:30 PM",
+      "supportsPickup": true,
+      "supportsDelivery": true,
+      "estimatedPrepMins": 12,
+      "isActive": true
+    }
+  ],
+  "categories": [
+    {
+      "categoryId": "cat-sakura-featured",
+      "tenantId": "sakura-roll",
+      "name": "Featured",
+      "slug": "featured",
+      "icon": "⭐",
+      "sortOrder": 1
+    },
+    {
+      "categoryId": "cat-sakura-rolls",
+      "tenantId": "sakura-roll",
+      "name": "Specialty Rolls",
+      "slug": "specialty-rolls",
+      "icon": "🍥",
+      "sortOrder": 2
+    },
+    {
+      "categoryId": "cat-sakura-nigiri",
+      "tenantId": "sakura-roll",
+      "name": "Nigiri & Sashimi",
+      "slug": "nigiri",
+      "icon": "🍣",
+      "sortOrder": 3
+    },
+    {
+      "categoryId": "cat-sakura-bento",
+      "tenantId": "sakura-roll",
+      "name": "Bento Boxes",
+      "slug": "bento-boxes",
+      "icon": "🍱",
+      "sortOrder": 4
+    },
+    {
+      "categoryId": "cat-sakura-drinks",
+      "tenantId": "sakura-roll",
+      "name": "Drinks & Sides",
+      "slug": "drinks",
+      "icon": "🍵",
+      "sortOrder": 5
+    },
+    {
+      "categoryId": "cat-burger-featured",
+      "tenantId": "bite-burger",
+      "name": "Featured",
+      "slug": "featured",
+      "icon": "🔥",
+      "sortOrder": 1
+    },
+    {
+      "categoryId": "cat-burger-burgers",
+      "tenantId": "bite-burger",
+      "name": "Smash Burgers",
+      "slug": "burgers",
+      "icon": "🍔",
+      "sortOrder": 2
+    },
+    {
+      "categoryId": "cat-burger-chicken",
+      "tenantId": "bite-burger",
+      "name": "Crispy Chicken",
+      "slug": "chicken",
+      "icon": "🍗",
+      "sortOrder": 3
+    },
+    {
+      "categoryId": "cat-burger-fries",
+      "tenantId": "bite-burger",
+      "name": "Fries & Shakes",
+      "slug": "fries",
+      "icon": "🍟",
+      "sortOrder": 4
+    },
+    {
+      "categoryId": "cat-verde-featured",
+      "tenantId": "verde-bowl",
+      "name": "Chef Bowls",
+      "slug": "featured",
+      "icon": "🥗",
+      "sortOrder": 1
+    },
+    {
+      "categoryId": "cat-verde-pitas",
+      "tenantId": "verde-bowl",
+      "name": "Warm Pitas",
+      "slug": "pitas",
+      "icon": "🥙",
+      "sortOrder": 2
+    },
+    {
+      "categoryId": "cat-verde-sides",
+      "tenantId": "verde-bowl",
+      "name": "Mezze & Drinks",
+      "slug": "sides",
+      "icon": "🍋",
+      "sortOrder": 3
+    }
+  ],
+  "menuItems": [
+    {
+      "itemId": "dragon-roll",
+      "tenantId": "sakura-roll",
+      "categoryId": "cat-sakura-rolls",
+      "name": "Firecracker Dragon Roll",
+      "description": "Crispy shrimp tempura, avocado, seared eel glaze, sesame crunch, and yuzu tobiko.",
+      "basePriceCents": 1495,
+      "calories": 520,
+      "allergens": [
+        "Shellfish",
+        "Soy",
+        "Sesame",
+        "Gluten"
+      ],
+      "imageKey": "sushi-dragon",
+      "badge": "Best Seller",
+      "isFeatured": true,
+      "isAvailable": true,
+      "modifierGroups": [
+        {
+          "groupId": "rice-choice",
+          "name": "Choice of Rice",
+          "minSelect": 1,
+          "maxSelect": 1,
+          "options": [
+            {
+              "optionId": "rice-sushi",
+              "name": "Seasoned White Sushi Rice",
+              "priceDeltaCents": 0,
+              "isDefault": true
+            },
+            {
+              "optionId": "rice-brown",
+              "name": "Organic Brown Rice",
+              "priceDeltaCents": 100
+            },
+            {
+              "optionId": "rice-black",
+              "name": "Forbidden Black Rice",
+              "priceDeltaCents": 150
+            }
+          ]
+        },
+        {
+          "groupId": "spice-level",
+          "name": "Spice Level",
+          "minSelect": 1,
+          "maxSelect": 1,
+          "options": [
+            {
+              "optionId": "spice-mild",
+              "name": "Mild (House Glaze)",
+              "priceDeltaCents": 0,
+              "isDefault": true
+            },
+            {
+              "optionId": "spice-medium",
+              "name": "Spicy Mayo Drizzle",
+              "priceDeltaCents": 50
+            },
+            {
+              "optionId": "spice-hot",
+              "name": "Volcano Jalapeño + Chili Crisp",
+              "priceDeltaCents": 125
+            }
+          ]
+        },
+        {
+          "groupId": "extra-sauces",
+          "name": "Extra Sauces & Add-ons",
+          "minSelect": 0,
+          "maxSelect": 3,
+          "options": [
+            {
+              "optionId": "addon-avocado",
+              "name": "Extra Hass Avocado",
+              "priceDeltaCents": 175,
+              "caloriesDelta": 90
+            },
+            {
+              "optionId": "addon-eel-sauce",
+              "name": "Side of Sweet Unagi Sauce",
+              "priceDeltaCents": 75,
+              "caloriesDelta": 45
+            },
+            {
+              "optionId": "addon-ginger",
+              "name": "Double Pickled Ginger & Wasabi",
+              "priceDeltaCents": 50,
+              "caloriesDelta": 10
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "itemId": "salmon-avocado-roll",
+      "tenantId": "sakura-roll",
+      "categoryId": "cat-sakura-rolls",
+      "name": "Atlantic Salmon Avocado Roll",
+      "description": "Wild-caught sashimi-grade salmon, creamy avocado, and toasted nori (8 pieces).",
+      "basePriceCents": 1150,
+      "calories": 380,
+      "allergens": [
+        "Fish",
+        "Soy"
+      ],
+      "imageKey": "sushi-salmon",
+      "badge": "Fresh Daily",
+      "isFeatured": true,
+      "isAvailable": true,
+      "modifierGroups": [
+        {
+          "groupId": "rice-choice",
+          "name": "Choice of Rice",
+          "minSelect": 1,
+          "maxSelect": 1,
+          "options": [
+            {
+              "optionId": "rice-sushi",
+              "name": "Seasoned White Sushi Rice",
+              "priceDeltaCents": 0,
+              "isDefault": true
+            },
+            {
+              "optionId": "rice-brown",
+              "name": "Organic Brown Rice",
+              "priceDeltaCents": 100
+            }
+          ]
+        },
+        {
+          "groupId": "wrapper-style",
+          "name": "Roll Style",
+          "minSelect": 1,
+          "maxSelect": 1,
+          "options": [
+            {
+              "optionId": "wrap-nori",
+              "name": "Classic Toasted Nori",
+              "priceDeltaCents": 0,
+              "isDefault": true
+            },
+            {
+              "optionId": "wrap-soy",
+              "name": "Pink Soy Paper Wrap",
+              "priceDeltaCents": 125
+            },
+            {
+              "optionId": "wrap-cucumber",
+              "name": "Keto Cucumber Wrap (No Rice)",
+              "priceDeltaCents": 200,
+              "caloriesDelta": -140
+            }
+          ]
+        },
+        {
+          "groupId": "extra-sauces",
+          "name": "Extra Sauces",
+          "minSelect": 0,
+          "maxSelect": 2,
+          "options": [
+            {
+              "optionId": "sauce-ponzu",
+              "name": "Citrus Ponzu Dip",
+              "priceDeltaCents": 75
+            },
+            {
+              "optionId": "sauce-spicy-mayo",
+              "name": "Yuzu Spicy Mayo",
+              "priceDeltaCents": 75
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "itemId": "tokyo-nigiri-flight",
+      "tenantId": "sakura-roll",
+      "categoryId": "cat-sakura-nigiri",
+      "name": "Tokyo 8-Piece Nigiri Flight",
+      "description": "2 Salmon, 2 Bluefin Tuna, 2 Yellowtail Hamachi, and 2 Seared Ebi Shrimp over warm rice.",
+      "basePriceCents": 1850,
+      "calories": 440,
+      "allergens": [
+        "Fish",
+        "Shellfish",
+        "Soy"
+      ],
+      "imageKey": "sushi-nigiri",
+      "badge": "Chef Selection",
+      "isFeatured": true,
+      "isAvailable": true,
+      "modifierGroups": [
+        {
+          "groupId": "sear-style",
+          "name": "Preparation",
+          "minSelect": 1,
+          "maxSelect": 1,
+          "options": [
+            {
+              "optionId": "prep-classic",
+              "name": "Classic Raw Sashimi-Grade",
+              "priceDeltaCents": 0,
+              "isDefault": true
+            },
+            {
+              "optionId": "prep-torched",
+              "name": "Aburi Flame-Torched with Truffle Salt",
+              "priceDeltaCents": 200
+            }
+          ]
+        },
+        {
+          "groupId": "soy-option",
+          "name": "Soy Sauce Preference",
+          "minSelect": 1,
+          "maxSelect": 1,
+          "options": [
+            {
+              "optionId": "soy-regular",
+              "name": "Brewed Shoyu Soy",
+              "priceDeltaCents": 0,
+              "isDefault": true
+            },
+            {
+              "optionId": "soy-tamari",
+              "name": "Gluten-Free Tamari",
+              "priceDeltaCents": 0
+            },
+            {
+              "optionId": "soy-low",
+              "name": "Low-Sodium Soy",
+              "priceDeltaCents": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "itemId": "spicy-tuna-crispy-rice",
+      "tenantId": "sakura-roll",
+      "categoryId": "cat-sakura-nigiri",
+      "name": "Spicy Tuna Crispy Rice",
+      "description": "6 golden pan-seared sushi rice cakes topped with spicy ahi tuna tartare and serrano.",
+      "basePriceCents": 1395,
+      "calories": 490,
+      "allergens": [
+        "Fish",
+        "Soy",
+        "Egg"
+      ],
+      "imageKey": "sushi-crispy",
+      "isFeatured": false,
+      "isAvailable": true,
+      "modifierGroups": [
+        {
+          "groupId": "spice-level",
+          "name": "Spice Level",
+          "minSelect": 1,
+          "maxSelect": 1,
+          "options": [
+            {
+              "optionId": "spice-medium",
+              "name": "Classic Spicy",
+              "priceDeltaCents": 0,
+              "isDefault": true
+            },
+            {
+              "optionId": "spice-hot",
+              "name": "Extra Serrano + Togarashi",
+              "priceDeltaCents": 75
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "itemId": "teriyaki-salmon-bento",
+      "tenantId": "sakura-roll",
+      "categoryId": "cat-sakura-bento",
+      "name": "Glazed Salmon Bento Box",
+      "description": "Char-grilled salmon teriyaki, 4-pc California roll, crispy gyoza, edamame & steamed rice.",
+      "basePriceCents": 1795,
+      "calories": 780,
+      "allergens": [
+        "Fish",
+        "Soy",
+        "Gluten",
+        "Sesame"
+      ],
+      "imageKey": "sushi-bento",
+      "badge": "Value Combo",
+      "isFeatured": true,
+      "isAvailable": true,
+      "modifierGroups": [
+        {
+          "groupId": "bento-side",
+          "name": "Included Soup or Salad",
+          "minSelect": 1,
+          "maxSelect": 1,
+          "options": [
+            {
+              "optionId": "side-miso",
+              "name": "Warm Wakame Miso Soup",
+              "priceDeltaCents": 0,
+              "isDefault": true
+            },
+            {
+              "optionId": "side-ginger-salad",
+              "name": "Crisp Ginger Dressing Salad",
+              "priceDeltaCents": 0
+            },
+            {
+              "optionId": "side-both",
+              "name": "Both Soup & Salad",
+              "priceDeltaCents": 250,
+              "caloriesDelta": 110
+            }
+          ]
+        },
+        {
+          "groupId": "bento-upgrade",
+          "name": "Roll Upgrade",
+          "minSelect": 0,
+          "maxSelect": 1,
+          "options": [
+            {
+              "optionId": "upgrade-spicy-tuna",
+              "name": "Upgrade California to Spicy Tuna Roll",
+              "priceDeltaCents": 200
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "itemId": "iced-yuzu-matcha",
+      "tenantId": "sakura-roll",
+      "categoryId": "cat-sakura-drinks",
+      "name": "Iced Yuzu Ceremonial Matcha",
+      "description": "Uji stone-ground matcha whisked over sparkling yuzu citrus and crystal ice.",
+      "basePriceCents": 550,
+      "calories": 90,
+      "allergens": [],
+      "imageKey": "drink-matcha",
+      "isFeatured": false,
+      "isAvailable": true,
+      "modifierGroups": [
+        {
+          "groupId": "sweetness",
+          "name": "Sweetness",
+          "minSelect": 1,
+          "maxSelect": 1,
+          "options": [
+            {
+              "optionId": "sweet-regular",
+              "name": "Standard Cane Syrup",
+              "priceDeltaCents": 0,
+              "isDefault": true
+            },
+            {
+              "optionId": "sweet-half",
+              "name": "Half Sweet",
+              "priceDeltaCents": 0
+            },
+            {
+              "optionId": "sweet-unsweet",
+              "name": "Unsweetened",
+              "priceDeltaCents": 0,
+              "caloriesDelta": -60
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "itemId": "double-gold-smash",
+      "tenantId": "bite-burger",
+      "categoryId": "cat-burger-burgers",
+      "name": "Double Gold Smash Meal",
+      "description": "Two seared Angus patties, double aged cheddar, caramelized onions, pickles & gold sauce + fries.",
+      "basePriceCents": 1349,
+      "calories": 940,
+      "allergens": [
+        "Gluten",
+        "Dairy",
+        "Egg",
+        "Soy"
+      ],
+      "imageKey": "burger-smash",
+      "badge": "QSR #1",
+      "isFeatured": true,
+      "isAvailable": true,
+      "modifierGroups": [
+        {
+          "groupId": "fries-size",
+          "name": "Fries Size",
+          "minSelect": 1,
+          "maxSelect": 1,
+          "options": [
+            {
+              "optionId": "fries-med",
+              "name": "Medium Crinkle Fries",
+              "priceDeltaCents": 0,
+              "isDefault": true
+            },
+            {
+              "optionId": "fries-large",
+              "name": "Large Crinkle Fries",
+              "priceDeltaCents": 140,
+              "caloriesDelta": 150
+            },
+            {
+              "optionId": "fries-loaded",
+              "name": "Cheese & Bacon Loaded Fries",
+              "priceDeltaCents": 290,
+              "caloriesDelta": 320
+            }
+          ]
+        },
+        {
+          "groupId": "burger-addons",
+          "name": "Extra Toppings",
+          "minSelect": 0,
+          "maxSelect": 3,
+          "options": [
+            {
+              "optionId": "add-bacon",
+              "name": "Applewood Smoked Bacon",
+              "priceDeltaCents": 199,
+              "caloriesDelta": 140
+            },
+            {
+              "optionId": "add-patty",
+              "name": "Make it a Triple Patty",
+              "priceDeltaCents": 299,
+              "caloriesDelta": 260
+            },
+            {
+              "optionId": "add-jalapeno",
+              "name": "Pickled Jalapeños",
+              "priceDeltaCents": 60
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "itemId": "nashville-hot-chicken",
+      "tenantId": "bite-burger",
+      "categoryId": "cat-burger-chicken",
+      "name": "Hot Honey Crispy Chicken",
+      "description": "Buttermilk-brined chicken breast, hot honey glaze, dill pickles on toasted brioche.",
+      "basePriceCents": 1099,
+      "calories": 690,
+      "allergens": [
+        "Gluten",
+        "Dairy",
+        "Egg"
+      ],
+      "imageKey": "burger-chicken",
+      "badge": "Spicy Hit",
+      "isFeatured": true,
+      "isAvailable": true,
+      "modifierGroups": [
+        {
+          "groupId": "heat-level",
+          "name": "Heat Level",
+          "minSelect": 1,
+          "maxSelect": 1,
+          "options": [
+            {
+              "optionId": "heat-classic",
+              "name": "Sweet Hot Honey",
+              "priceDeltaCents": 0,
+              "isDefault": true
+            },
+            {
+              "optionId": "heat-blazing",
+              "name": "Blazing Cayenne Dust",
+              "priceDeltaCents": 50
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "itemId": "vanilla-bean-shake",
+      "tenantId": "bite-burger",
+      "categoryId": "cat-burger-fries",
+      "name": "Madagascar Vanilla Shake",
+      "description": "Thick hand-spun custard milkshake topped with whipped cream.",
+      "basePriceCents": 529,
+      "calories": 510,
+      "allergens": [
+        "Dairy"
+      ],
+      "imageKey": "drink-shake",
+      "isFeatured": true,
+      "isAvailable": true,
+      "modifierGroups": [
+        {
+          "groupId": "shake-size",
+          "name": "Cup Size",
+          "minSelect": 1,
+          "maxSelect": 1,
+          "options": [
+            {
+              "optionId": "size-reg",
+              "name": "Regular (16 oz)",
+              "priceDeltaCents": 0,
+              "isDefault": true
+            },
+            {
+              "optionId": "size-lg",
+              "name": "Large (22 oz)",
+              "priceDeltaCents": 120,
+              "caloriesDelta": 170
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "itemId": "harissa-chicken-bowl",
+      "tenantId": "verde-bowl",
+      "categoryId": "cat-verde-featured",
+      "name": "Charred Harissa Chicken Bowl",
+      "description": "Herb-roasted chicken, saffron basmati, whipped feta, roasted chickpeas & lemon tahini.",
+      "basePriceCents": 1425,
+      "calories": 640,
+      "allergens": [
+        "Dairy",
+        "Sesame"
+      ],
+      "imageKey": "bowl-harissa",
+      "badge": "Most Ordered",
+      "isFeatured": true,
+      "isAvailable": true,
+      "modifierGroups": [
+        {
+          "groupId": "bowl-base",
+          "name": "Choose Your Base",
+          "minSelect": 1,
+          "maxSelect": 1,
+          "options": [
+            {
+              "optionId": "base-saffron",
+              "name": "Saffron Basmati & Baby Kale",
+              "priceDeltaCents": 0,
+              "isDefault": true
+            },
+            {
+              "optionId": "base-greens",
+              "name": "100% Supergreens",
+              "priceDeltaCents": 0,
+              "caloriesDelta": -140
+            },
+            {
+              "optionId": "base-quinoa",
+              "name": "Warm Tri-Color Quinoa",
+              "priceDeltaCents": 100
+            }
+          ]
+        },
+        {
+          "groupId": "bowl-extras",
+          "name": "Extra Toppings",
+          "minSelect": 0,
+          "maxSelect": 3,
+          "options": [
+            {
+              "optionId": "extra-avocado",
+              "name": "Smashed Avocado",
+              "priceDeltaCents": 200
+            },
+            {
+              "optionId": "extra-pita",
+              "name": "Warm Garlic Pita Bread",
+              "priceDeltaCents": 175
+            },
+            {
+              "optionId": "extra-feta",
+              "name": "Double Whipped Feta",
+              "priceDeltaCents": 150
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "itemId": "falafel-tahini-pita",
+      "tenantId": "verde-bowl",
+      "categoryId": "cat-verde-pitas",
+      "name": "Crispy Herb Falafel Pita",
+      "description": "Fresh parsley falafel, cucumber-tomato salad, pickled turnips & creamy tahini in warm pita.",
+      "basePriceCents": 1175,
+      "calories": 560,
+      "allergens": [
+        "Gluten",
+        "Sesame"
+      ],
+      "imageKey": "bowl-pita",
+      "badge": "Plant-Based",
+      "isFeatured": true,
+      "isAvailable": true,
+      "modifierGroups": [
+        {
+          "groupId": "sauce-pick",
+          "name": "Dressing",
+          "minSelect": 1,
+          "maxSelect": 1,
+          "options": [
+            {
+              "optionId": "dress-tahini",
+              "name": "Lemon Herb Tahini",
+              "priceDeltaCents": 0,
+              "isDefault": true
+            },
+            {
+              "optionId": "dress-zhoug",
+              "name": "Spicy Cilantro Zhoug",
+              "priceDeltaCents": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "itemId": "mint-lemonade",
+      "tenantId": "verde-bowl",
+      "categoryId": "cat-verde-sides",
+      "name": "Fresh Mint & Cucumber Lemonade",
+      "description": "Cold-pressed Meyer lemon juice muddled with garden mint and cucumber.",
+      "basePriceCents": 450,
+      "calories": 110,
+      "allergens": [],
+      "imageKey": "drink-lemonade",
+      "isFeatured": false,
+      "isAvailable": true,
+      "modifierGroups": []
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "ord_mxtpqgeq_c920",
+      "orderNumber": "#1486",
+      "tenantId": "sakura-roll",
+      "storeId": "sakura-lic",
+      "storeName": "Sakura Roll — Court Square",
+      "customerName": "Alex Morgan",
+      "customerEmail": "alex@example.com",
+      "fulfillmentType": "pickup",
+      "status": "confirmed",
+      "items": [
+        {
+          "itemId": "dragon-roll",
+          "name": "Firecracker Dragon Roll",
+          "quantity": 3,
+          "unitPriceCents": 1595,
+          "lineTotalCents": 4785,
+          "modifiersSummary": [
+            "Organic Brown Rice",
+            "Mild (House Glaze)"
+          ]
+        }
+      ],
+      "subtotalCents": 4785,
+      "taxCents": 425,
+      "deliveryFeeCents": 0,
+      "totalAmountCents": 5210,
+      "estimatedReadyMins": 10,
+      "createdAt": "2026-12-19T01:02:51.027Z"
+    },
+    {
+      "orderId": "ord_mxqqrmwp_tco0",
+      "orderNumber": "#5318",
+      "tenantId": "sakura-roll",
+      "storeId": "sakura-lic",
+      "storeName": "Sakura Roll — Court Square",
+      "customerName": "Alex Morgan",
+      "customerEmail": "alex@example.com",
+      "fulfillmentType": "pickup",
+      "status": "confirmed",
+      "items": [
+        {
+          "itemId": "tokyo-nigiri-flight",
+          "name": "Tokyo 8-Piece Nigiri Flight",
+          "quantity": 2,
+          "unitPriceCents": 2050,
+          "lineTotalCents": 4100,
+          "modifiersSummary": [
+            "Aburi Flame-Torched with Truffle Salt",
+            "Gluten-Free Tamari"
+          ]
+        }
+      ],
+      "subtotalCents": 4100,
+      "taxCents": 364,
+      "deliveryFeeCents": 0,
+      "totalAmountCents": 4464,
+      "estimatedReadyMins": 10,
+      "createdAt": "2026-12-16T23:08:27.193Z"
+    },
+    {
+      "orderId": "ord_mxqq1exj_we15",
+      "orderNumber": "#6960",
+      "tenantId": "sakura-roll",
+      "storeId": "sakura-midtown",
+      "storeName": "Sakura Roll — Herald Square",
+      "customerName": "Alex Morgan",
+      "customerEmail": "alex@example.com",
+      "fulfillmentType": "pickup",
+      "status": "confirmed",
+      "items": [
+        {
+          "itemId": "dragon-roll",
+          "name": "Firecracker Dragon Roll",
+          "quantity": 1,
+          "unitPriceCents": 1495,
+          "lineTotalCents": 1495,
+          "modifiersSummary": [
+            "Seasoned White Sushi Rice",
+            "Mild (House Glaze)"
+          ]
+        }
+      ],
+      "subtotalCents": 1495,
+      "taxCents": 133,
+      "deliveryFeeCents": 0,
+      "totalAmountCents": 1628,
+      "estimatedReadyMins": 12,
+      "createdAt": "2026-12-16T22:48:03.799Z"
+    }
+  ]
+}
